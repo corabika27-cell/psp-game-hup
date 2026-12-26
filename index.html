@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSP GAME HUB</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#101525;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+header{
+ background:#19243b;
+ padding:25px 12px;
+ border-bottom:2px solid #557cff;
+}
+h1{color:#72a0ff;margin:5px}
+.subtitle{color:#b8c5df}
+main{padding:25px 15px}
+.panel{
+ background:#1b2740;
+ padding:25px 15px;
+ border-radius:18px;
+ max-width:500px;
+ margin:20px auto;
+}
+button{
+ background:#4779ff;
+ color:white;
+ border:0;
+ padding:14px 25px;
+ border-radius:10px;
+ font-size:17px;
+ cursor:pointer;
+}
+input{display:none}
+#filename{
+ color:#a9c8ff;
+ margin:20px;
+ overflow-wrap:anywhere;
+}
+footer{color:#8290aa;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎮 PSP GAME HUB</h1>
+<p class="subtitle">عالم ألعاب PSP بين يديك</p>
+</header>
+
+<main>
+<div class="panel">
+<h2>مكتبة الألعاب</h2>
+<p>اختر لعبة PSP من ملفات جهازك</p>
+
+<label for="game">
+<button>📁 اختيار لعبة ISO</button>
+</label>
+
+<input type="file" id="game" accept=".iso,.cso">
+
+<div id="filename">لم يتم اختيار لعبة بعد</div>
+<p>سيتم تجهيز تشغيل اللعبة داخل المتصفح.</p>
+</div>
+</main>
+
+<footer>
+PSP GAME HUB © 2026
+</footer>
+
+<script>
+document.getElementById("game").onchange=function(){
+ const file=this.files[0];
+ if(file){
+  document.getElementById("filename").textContent=
+  "اللعبة المختارة: "+file.name;
+ }
+};
+</script>
+
+</body>
+</html>
