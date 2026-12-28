@@ -59,11 +59,16 @@ footer{color:#8290aa;padding:25px}
 <h2>مكتبة الألعاب</h2>
 <p>اختر لعبة PSP من ملفات جهازك</p>
 
-<label for="game">
-📁 اختيار لعبة ISO
-</label>
+<input
+  type="file"
+  id="game"
+  accept=".iso,.cso"
+  style="display:block; margin:25px auto; padding:20px; font-size:18px; color:white;"
+>
 
-<input type="file" id="game" accept=".iso,.cso">
+
+
+
 
 <div id="filename">لم يتم اختيار لعبة بعد</div>
 <p>سيتم تجهيز تشغيل اللعبة داخل المتصفح.</p>
